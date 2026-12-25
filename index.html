@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Vidraçaria Esquadrividrozz | Vidro, espelho e esquadria em Salvador</title>
+<meta name="description" content="Vidraçaria na Ribeira, Salvador: box, janelas e portas de vidro, espelhos, esquadrias de alumínio, grades e guarda-corpo. Peça orçamento no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tomorrow:wght@500;600;700&family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#0a2527;--mar:#123c3f;--vidro:#7fd6bd;--vidro2:#b9efdd;--fita:#f2c230;--papel:#eef3f1;--tinta:#10201f;--suave:#4a5f5d}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:"Albert Sans",system-ui,sans-serif;color:var(--tinta);background:var(--papel);font-size:17px;line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.t{font-family:Tomorrow,sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.01em}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.rot{font:600 12px/1 Tomorrow,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--suave);display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.rot::before{content:"";width:28px;height:4px;background:var(--fita)}
+.escuro{background:var(--noite);color:#fff}.escuro .rot{color:var(--vidro)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;background:var(--fita);color:#1a1500;font:700 16px/1 "Albert Sans";text-decoration:none;border-radius:4px;border:0;cursor:pointer}
+.btn.v{background:transparent;color:#fff;border:2px solid var(--vidro)}
+.btn:hover{background:#ffd54a}
+.pic{overflow:hidden;background:var(--mar)}.pic img{width:100%;height:100%;object-fit:cover}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:var(--noite);color:#fff;border-bottom:1px solid #1f5256}
+.nav .w{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px}
+.logo{font:700 17px/1 Tomorrow;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:22px;height:22px;border:3px solid var(--vidro);border-right-color:var(--fita);border-bottom-color:var(--fita);display:block}
+.nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+/* topo */
+.hero{background:var(--noite);color:#fff;padding:0}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding:64px 0}
+.hero h1{font-size:clamp(38px,6.2vw,76px);margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--vidro)}
+.hero p.l{font-size:19px;color:#cfe3de;max-width:520px;margin-bottom:28px}
+.bt{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.nota{display:flex;align-items:center;gap:14px;border-top:1px solid #1f5256;padding-top:22px}
+.nota b{font:700 44px/1 Tomorrow;color:var(--fita)}
+.nota span{font-size:15px;color:#cfe3de;line-height:1.35}
+.nota .st{color:var(--fita);letter-spacing:3px;font-size:18px;display:block}
+.hero .foto{aspect-ratio:4/5;border:10px solid var(--mar);outline:3px solid var(--vidro);outline-offset:-3px}
+.faixa{background:var(--fita);color:#1a1500;padding:0}
+.faixa .w{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.faixa div{padding:20px 18px;font:600 15px/1.25 Tomorrow;border-right:2px solid #1a1500}.faixa div:last-child{border:0}
+.faixa small{display:block;font:500 13px/1.3 "Albert Sans";margin-top:4px}
+/* serviços */
+.sv h2,.gal h2,.com h2,.av h2,.ped h2,.dv h2,.hr h2,.of h2{font-size:clamp(30px,4.6vw,52px);margin-bottom:12px}
+.sub{color:var(--suave);max-width:600px;margin-bottom:40px}
+.lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.card{background:#fff;border-bottom:5px solid var(--vidro);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/3}
+.card .tx{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:24px}
+.card p{color:var(--suave);font-size:16px}
+.card .btn{margin-top:auto;align-self:flex-start;min-height:46px;font-size:15px}
+.card.larg{grid-column:1/-1;flex-direction:row}
+.card.larg .pic{flex:1.1;aspect-ratio:auto;min-height:340px}.card.larg .tx{flex:1;justify-content:center;padding:34px}
+/* galeria */
+.gal{background:var(--mar);color:#fff}.gal .sub{color:#b8d2cc}.gal .rot{color:var(--vidro)}
+.mos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:210px;gap:12px}
+.mos .pic{border-radius:2px}
+.mos{grid-auto-flow:dense}.mos .a{grid-column:span 2;grid-row:span 2}.mos .b{grid-row:span 2}.mos .c,.mos .e{grid-column:span 2}
+/* oficina */
+.of .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.of .pic{aspect-ratio:4/5}
+.of p{margin-bottom:16px;color:var(--suave)}
+.fr{font:600 clamp(22px,3vw,32px)/1.25 Tomorrow;color:var(--tinta);border-left:6px solid var(--fita);padding-left:18px;margin:26px 0}
+/* como */
+.com .passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.pas{border:2px solid #1f5256;padding:28px 24px;background:#0f3033}
+.pas b{font:700 54px/1 Tomorrow;color:var(--fita);display:block;margin-bottom:14px}
+.pas h3{font-size:22px;margin-bottom:8px}.pas p{color:#cfe3de;font-size:16px}
+/* avaliações */
+.av .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.rv{background:#fff;padding:26px;border-top:5px solid var(--fita);display:flex;flex-direction:column;gap:12px}
+.rv .st{color:#b8860b;letter-spacing:3px}
+.rv p{font-size:17px;white-space:pre-line}
+.rv cite{font:600 14px Tomorrow;font-style:normal;color:var(--suave);margin-top:auto}
+/* pedido */
+.ped{background:var(--vidro2)}
+.ped .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
+form[data-pedido]{background:#fff;padding:30px;border:3px solid var(--noite)}
+fieldset{border:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:20px}
+legend{font:700 18px Tomorrow;margin-bottom:14px}
+form label{font-weight:600}
+form fieldset label{display:flex;align-items:center;padding:10px 14px;border:2px solid #c6d6d2;background:var(--papel);min-height:52px;font-size:16px}
+form label:has(input[type=checkbox]:checked){background:var(--noite);color:#fff;border-color:var(--noite)}
+form label:has(:focus-visible){outline:3px solid var(--fita);outline-offset:2px}
+form input[type=text]{margin:8px 0 18px;padding:12px 14px;border:2px solid #c6d6d2;font:inherit;border-radius:0}
+[data-msg]{background:var(--papel);padding:14px 16px;border-left:6px solid var(--vidro);margin-bottom:18px;font-size:16px}
+.ped .l{color:#27413f}
+/* dúvidas */
+.dv .w{max-width:860px}
+details{border-bottom:2px solid #c6d6d2}
+summary{font:600 19px Tomorrow;padding:12px 0}
+details p{padding:0 0 20px;color:var(--suave);max-width:680px}
+/* horário */
+.hr .w{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.hr table{width:100%;border-collapse:collapse}
+.hr td{padding:13px 0;border-bottom:1px solid #1f5256;font-size:17px}.hr td:last-child{text-align:right;color:var(--vidro);font-weight:600}
+.hr address{font-style:normal;font-size:20px;line-height:1.5;margin-bottom:22px}
+.hr a.btn{margin-right:10px;margin-bottom:10px}
+footer{background:#061819;color:#9bb8b2;padding:34px 0 40px;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1);display:none}
+.fixo.on{transform:none}
+@media(max-width:900px){
+ section{padding:56px 0}
+ .hero .w{grid-template-columns:minmax(0,1fr);gap:30px;padding:0 0 44px;width:100%}
+ .hero .foto{order:-1;aspect-ratio:4/4.2;border:0;outline:0}
+ .hero .tt{padding:0 20px}
+ .faixa .w{grid-template-columns:minmax(0,1fr)}.faixa div{border-right:0;border-bottom:2px solid #1a1500}
+ .lista{grid-template-columns:minmax(0,1fr)}.card.larg{flex-direction:column}.card.larg .pic{aspect-ratio:4/3;min-height:0}.card.larg .tx{padding:22px}
+ .mos{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:190px}.mos .a{grid-column:span 2;grid-row:span 2}.mos .b{grid-row:span 1}.mos .c{grid-column:span 2}.mos .e{grid-column:span 1}
+ .of .w,.ped .w,.hr .w{grid-template-columns:minmax(0,1fr);gap:32px}
+ .com .passos,.av .gr{grid-template-columns:minmax(0,1fr)}
+ form[data-pedido]{padding:20px}fieldset{grid-template-columns:minmax(0,1fr)}
+ .fixo{display:flex}body{padding-bottom:0}footer{padding-bottom:96px}
+ .nav .btn{display:none}
+}
+</style></head><body>
+<header class="nav"><div class="w"><a class="logo" href="#"><i></i>Esquadrividrozz</a><a class="btn" data-btn data-botao-topo href="https://wa.me/5571982577471?text=Oi%2C%20Esquadrividrozz!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Orçamento no WhatsApp</a></div></header>
+
+<section class="hero" style="padding:0"><div class="w">
+ <div class="tt">
+  <p class="rot" data-abre="0" style="color:var(--vidro)">Vidraçaria · Ribeira, Salvador</p>
+  <h1 data-abre="1">Vidro, espelho e esquadria <em>sob medida</em> em Salvador.</h1>
+  <p class="l" data-abre="2">Box, janelas e portas de vidro, espelhos, esquadrias de alumínio, grades e guarda-corpo. Mande foto e medida no WhatsApp e peça seu orçamento.</p>
+  <div class="bt" data-abre="3" data-cta-topo><a class="btn" data-btn href="https://wa.me/5571982577471?text=Oi%2C%20Esquadrividrozz!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a><a class="btn v" data-btn href="#servicos">Ver serviços</a></div>
+  <div class="nota" data-abre="4"><b>5,0</b><span><i class="st" style="font-style:normal">★★★★★</i>81 avaliações no Google</span></div>
+ </div>
+ <div class="foto pic" data-abre="2"><img src="img/top.jpg" alt="Porta de vidro de correr com perfil escuro instalada em abertura de alvenaria" width="1200" height="1200" fetchpriority="high"></div>
+</div></section>
+
+<div class="faixa"><div class="w"><div>Orçamento pelo WhatsApp<small>Mande foto e medida</small></div><div>Nota 5,0 no Google<small>81 avaliações de clientes</small></div><div>Tv. União, 22 · Ribeira<small>Salvador, Bahia</small></div></div></div>
+
+<section class="sv" id="servicos"><div class="w">
+ <p class="rot">O que a gente faz</p><h2>Cinco frentes, uma vidraçaria.</h2>
+ <p class="sub">Escolha o serviço e já abra a conversa com a mensagem pronta.</p>
+ <div class="lista">
+  <article class="card larg" data-entra="foto"><div class="pic"><img src="img/vidro.jpg" alt="Porta de vidro de correr instalada" loading="lazy" width="1200" height="900"></div><div class="tx"><h3>Portas e janelas de vidro</h3><p>Vidro de correr com perfil firme, medido para o vão da sua obra. Instalação feita pela equipe.</p><a class="btn" data-btn href="https://wa.me/5571982577471?text=Oi%2C%20Esquadrividrozz!%20Quero%20um%20or%C3%A7amento%20de%20porta%20ou%20janela%20de%20vidro." target="_blank" rel="noopener">Orçar este serviço</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/alum.jpg" alt="Perfis de alumínio e serra de esquadria na oficina" loading="lazy" width="1200" height="900"></div><div class="tx"><h3>Esquadrias de alumínio</h3><p>Perfis cortados na própria oficina, na Ribeira.</p><a class="btn" data-btn href="https://wa.me/5571982577471?text=Oi%2C%20Esquadrividrozz!%20Quero%20um%20or%C3%A7amento%20de%20esquadria%20de%20alum%C3%ADnio." target="_blank" rel="noopener">Orçar este serviço</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/grade.jpg" alt="Janela com grade de ferro trabalhada e vidro" loading="lazy" width="1200" height="900"></div><div class="tx"><h3>Grades de proteção</h3><p>Grade de ferro com desenho, junto com a janela e o vidro.</p><a class="btn" data-btn href="https://wa.me/5571982577471?text=Oi%2C%20Esquadrividrozz!%20Quero%20um%20or%C3%A7amento%20de%20grade." target="_blank" rel="noopener">Orçar este serviço</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/guarda.jpg" alt="Guarda-corpo branco em varanda" loading="lazy" width="1200" height="900"></div><div class="tx"><h3>Guarda-corpo</h3><p>Guarda-corpo branco para varanda e área aberta.</p><a class="btn" data-btn href="https://wa.me/5571982577471?text=Oi%2C%20Esquadrividrozz!%20Quero%20um%20or%C3%A7amento%20de%20guarda-corpo." target="_blank" rel="noopener">Orçar este serviço</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/espelho.jpg" alt="Espelho de formato orgânico na parede" loading="lazy" width="1200" height="900" style="object-position:50% 40%"></div><div class="tx"><h3>Espelhos</h3><p>Espelho sob medida, inclusive em formato orgânico.</p><a class="btn" data-btn href="https://wa.me/5571982577471?text=Oi%2C%20Esquadrividrozz!%20Quero%20um%20or%C3%A7amento%20de%20espelho." target="_blank" rel="noopener">Orçar este serviço</a></div></article>
+ </div>
+</div></section>
+
+<section class="gal"><div class="w">
+ <p class="rot">Trabalhos feitos</p><h2>Do vão à instalação.</h2>
+ <p class="sub">Alguns serviços da vidraçaria, do vidro de correr ao espelho decorativo.</p>
+ <div class="mos">
+  <div class="pic a"><img src="img/esp3.jpg" alt="Espelho orgânico refletindo um quarto" loading="lazy" width="1200" height="1200"></div>
+  <div class="pic"><img src="img/grade2.jpg" alt="Detalhe de grade de ferro" loading="lazy" width="800" height="800"></div>
+  <div class="pic b"><img src="img/espelho2.jpg" alt="Espelho orgânico com janela ao fundo" loading="lazy" width="800" height="1000"></div>
+  <div class="pic"><img src="img/guarda2.jpg" alt="Guarda-corpo branco visto de perto" loading="lazy" width="800" height="800"></div>
+  <div class="pic c"><img src="img/top.jpg" alt="Porta de vidro instalada" loading="lazy" width="1200" height="800" style="object-position:50% 45%"></div>
+  <div class="pic e"><img src="img/esp4.jpg" alt="Espelho com vaso e cama refletidos" loading="lazy" width="800" height="800"></div>
+ </div>
+</div></section>
+
+<section class="of"><div class="w">
+ <div data-entra="foto"><div class="pic"><img src="img/oficina.jpg" alt="Entrada da oficina com portão de enrolar aberto e serra de esquadria" loading="lazy" width="900" height="1100"></div></div>
+ <div>
+  <p class="rot">A oficina</p><h2>Na Ribeira, direto com quem corta e instala.</h2>
+  <p>A Esquadrividrozz fica na Travessa União, 22, na Ribeira, em Salvador. O atendimento é com o Ítalo e a equipe, como os clientes contam nas avaliações do Google.</p>
+  <p class="fr" data-palavras>Mande a foto do local e a medida. A gente responde com o orçamento.</p>
+  <a class="btn" data-btn href="https://wa.me/5571982577471?text=Oi%2C%20Esquadrividrozz!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Falar no WhatsApp</a>
+ </div>
+</div></section>
+
+<section class="com escuro"><div class="w">
+ <p class="rot">Como funciona</p><h2>Três passos, tudo pelo WhatsApp.</h2>
+ <div class="passos">
+  <div class="pas" data-entra="sobe"><b>01</b><h3>Mande foto ou mensagem</h3><p>Conte o que precisa e mande uma foto do local, se tiver.</p></div>
+  <div class="pas" data-entra="sobe"><b>02</b><h3>Receba o orçamento</h3><p>A equipe responde com o valor do serviço.</p></div>
+  <div class="pas" data-entra="sobe"><b>03</b><h3>Serviço feito</h3><p>Combinado o orçamento, a equipe faz a instalação.</p></div>
+ </div>
+</div></section>
+
+<section class="av"><div class="w">
+ <p class="rot">Quem já contratou</p><h2>Quem deu 5 estrelas no Google.</h2>
+ <p class="sub">Nota 5,0 em 81 avaliações. Cinco delas, do jeito que foram escritas.</p>
+ <div class="gr">
+  <figure class="rv"><span class="st">★★★★★</span><p>Serviço de extrema qualidade em todos os aspectos! Queria agradecer ao Ítalo pelo atendimento e a toda sua equipe, seguros do que estavam fazendo trazendo total tranquilidade para mim como cliente, adorei o resultado do meu box, e posso garantir que viraram minha principal indicação!</p><cite>Victoria C. · no Google</cite></figure>
+  <figure class="rv"><span class="st">★★★★★</span><p>Segundo serviço que fazemos com Ítalo e ficamos muito satisfeitos. Primeiro fizemos tampos de mesa de vidro sob medida para o escritório e o segundo serviço foi uma revisão do box do banheiro e colocação de uma folha que havia quebrado. Tudo feito com rapidez e qualidade. Recomendo a empresa e o profissional.</p><cite>Rita M. · no Google</cite></figure>
+  <figure class="rv"><span class="st">★★★★★</span><p>O melhor que já fez serviço pra mim
+Preço compatível com a qualidade.
+Pontual e super gente-bow. Parabéns</p><cite>Felipe S. · no Google</cite></figure>
+  <figure class="rv"><span class="st">★★★★★</span><p>Profissional excelente,colocação rápida nos meus dois banheiros, Ítalo e sua equipe são nota 10.</p><cite>Derli F. · no Google</cite></figure>
+ </div>
+</div></section>
+
+<section class="ped"><div class="w">
+ <div><p class="rot">Monte o pedido</p><h2>Escolha o que precisa. A mensagem sai pronta.</h2><p class="l">Marque os serviços, diga o bairro e abra a conversa no WhatsApp já com o pedido escrito.</p></div>
+ <form data-pedido="5571982577471" data-oi="Oi, Esquadrividrozz! Vim pelo site e quero" data-verbo="pedir" data-vazio="um orçamento" data-fim="Pode me passar um orçamento?">
+  <fieldset><legend>O que você precisa?</legend>
+   <label><input type="checkbox" value="box de banheiro">Box de banheiro</label>
+   <label><input type="checkbox" value="porta ou janela de vidro" checked>Porta ou janela de vidro</label>
+   <label><input type="checkbox" value="tampo de mesa de vidro">Tampo de mesa de vidro</label>
+   <label><input type="checkbox" value="espelho">Espelho</label>
+   <label><input type="checkbox" value="esquadria de alumínio">Esquadria de alumínio</label>
+   <label><input type="checkbox" value="grade">Grade</label>
+   <label><input type="checkbox" value="guarda-corpo">Guarda-corpo</label>
+  </fieldset>
+  <label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Ribeira, vidro quebrado na janela">
+  <p data-msg aria-live="polite">Oi, Esquadrividrozz! Vim pelo site e quero pedir um orçamento.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5571982577471" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="dv"><div class="w">
+ <p class="rot">Dúvidas</p><h2>Perguntas de quem vai pedir.</h2><div style="height:20px"></div>
+ <details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp, (71) 98257-7471. Mande uma foto do local e conte o que precisa, ou use o formulário acima.</p></details>
+ <details><summary>Onde fica a vidraçaria?</summary><p>Na Travessa União, 22, bairro da Ribeira, em Salvador, Bahia.</p></details>
+ <details><summary>Que serviços vocês fazem?</summary><p>Box de banheiro, portas e janelas de vidro, tampos de mesa de vidro, espelhos, esquadrias de alumínio, grades e guarda-corpo.</p></details>
+ <details><summary>Qual o horário de atendimento?</summary><p>Segunda a sábado, atendimento 24 horas, segundo o Google. Domingo fechado.</p></details>
+ <details><summary>Quanto custa?</summary><p>O valor depende da medida e do serviço. Pergunte no WhatsApp.</p></details>
+</div></section>
+
+<section class="hr escuro"><div class="w">
+ <div><p class="rot">Onde e quando</p><h2>Horário e endereço.</h2><div style="height:18px"></div>
+  <address>Vidraçaria Esquadrividrozz<br>Tv. União, 22 - Ribeira<br>Salvador - BA, 40421-600<br>(71) 98257-7471</address>
+  <a class="btn" data-btn href="https://wa.me/5571982577471?text=Oi%2C%20Esquadrividrozz!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  <a class="btn v" data-btn href="https://maps.google.com/?cid=15387056722116023832" target="_blank" rel="noopener">Ver no Google Maps</a></div>
+ <table><tr><td>Segunda-feira</td><td>24 horas</td></tr><tr><td>Terça-feira</td><td>24 horas</td></tr><tr><td>Quarta-feira</td><td>24 horas</td></tr><tr><td>Quinta-feira</td><td>24 horas</td></tr><tr><td>Sexta-feira</td><td>24 horas</td></tr><tr><td>Sábado</td><td>24 horas</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table>
+</div></section>
+<footer><div class="w">Vidraçaria Esquadrividrozz · Tv. União, 22 - Ribeira, Salvador - BA</div></footer>
+<a class="btn fixo" id="fixo" data-btn href="https://wa.me/5571982577471?text=Oi%2C%20Esquadrividrozz!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+<script src="kit.js" defer></script>
+<script>addEventListener("scroll",function(){document.getElementById("fixo").classList.toggle("on",scrollY>700)},{passive:true})</script>
+</body></html>
